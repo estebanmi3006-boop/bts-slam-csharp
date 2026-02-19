@@ -1,0 +1,14 @@
+C:\Users\Esteb\bts-slam-csharp\bin\Debug\net10.0\bts-slam-csharp.exe
+C:\Users\Esteb\bts-slam-csharp\bin\Debug\net10.0\bts-slam-csharp.deps.json
+C:\Users\Esteb\bts-slam-csharp\bin\Debug\net10.0\bts-slam-csharp.runtimeconfig.json
+C:\Users\Esteb\bts-slam-csharp\bin\Debug\net10.0\bts-slam-csharp.dll
+C:\Users\Esteb\bts-slam-csharp\bin\Debug\net10.0\bts-slam-csharp.pdb
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.AssemblyInfoInputs.cache
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.AssemblyInfo.cs
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.csproj.CoreCompileInputs.cache
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.dll
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\refint\bts-slam-csharp.dll
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.pdb
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\bts-slam-csharp.genruntimeconfig.cache
+C:\Users\Esteb\bts-slam-csharp\obj\Debug\net10.0\ref\bts-slam-csharp.dll
